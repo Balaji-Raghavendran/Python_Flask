@@ -28,5 +28,5 @@ def square_number(number):
     return f"square of the number {number} is: {num}"   #it will print the square value
 
 
-if __name__ == "__main__":    #it will start the server only when I run this file myself in terminal "python app.py"
+if __name__ == "__main__":    #it will start the server only when I run this file myself in terminal "python flask_program.py"
     app.run(debug=True)       #runs the program and can be debugged while running.
