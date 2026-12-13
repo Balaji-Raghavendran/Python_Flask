@@ -2,7 +2,7 @@ from flask import Flask         #imports Flask class from flask package
 
 app = Flask(__name__)   #creates the web application
 
-@app.route('/')         #@app.route will connect the URL to the functioon below it, when the URL is blank after / value is not provided
+@app.route('/')         #@app.route will connect the URL to the function below it, when the URL is blank after / value is not provided
 def main_page():
     return "Main page"  #should display Main page text
 
